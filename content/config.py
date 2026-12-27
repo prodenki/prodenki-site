@@ -32,7 +32,7 @@ SITE = {
 
     # Measurement (from the marketing plan). Leave empty until the accounts exist.
     "ga4_id": "",           # e.g. "G-XXXXXXXXXX"
-    "gtm_id": "",           # e.g. "GTM-XXXXXXX" (use either GTM or GA4)
+    "gtm_id": "GTM-KMP2XFW4",           # e.g. "GTM-XXXXXXX" (use either GTM or GA4)
     "meta_pixel_id": "",    # e.g. "123456789012345"
 
     # WEG: True shows a "Pedir orçamento WEG" button and a "Fornecimento de material WEG"
